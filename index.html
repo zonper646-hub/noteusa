@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой новый проект</title>
+
+    <!-- Подключение шрифтов -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        /* Сброс стандартных отступов */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    
+    /* ФОН: Картинка + тёмный градиент поверх неё */
+    background-image: 
+        linear-gradient(rgba(18, 18, 26, 0.8), rgba(18, 18, 26, 0.8)),
+        url("https://i.postimg.cc/BbGXTfLY/IMG-20260708-193130-530.jpg");
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #12121a;
+
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+        .body2 {
+          width: 110%;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(18, 18, 26, 0.8), rgba(18, 18, 26, 0.8)), url("https://i.postimg.cc/SKT7qrT7/IMG-20260708-190527-990.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #12121a;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.body3 {
+  width: 110%;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+
+    /* Фон: Картинка + тёмный градиент поверх неё */
+    background-image: 
+        linear-gradient(rgba(18, 18, 26, 0.85), rgba(18, 18, 26, 0.85)),
+        url("https://i.postimg.cc/c1j0fCdy/IMG-20260709-102203-958.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #12121a;
+
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    -webkit-tap-highlight-color: transparent;
+}
+        h1 {
+          font-family: 'Playfair Display', serif;
+          background-image: linear-gradient(to right, #cad5efff, #4b5adbff);
+          display: inline-block;
+          background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-fill-color: transparent;
+        color: transparent;
+        margin: 160px 0px; }
+        .card {
+          padding: 5px;
+          width: 350px;
+          height: 50px;
+          background:  rgba(70,50,255, 0.1);
+          border-radius: 23px;
+          border: 1.5px solid rgba(70,50,255, 0.4);
+          box-shadow: 1px 1px 5px black;
+          transition: box-shadow 0.4s ease, border 0.4s ease;
+          text-align: center;
+        }
+        h2 {
+          text-align: center;
+    background-image: linear-gradient(to right, #cee5e2ff, #90ece2ff);
+    display: inline-block;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    font-size: 23px;
+}
+.h2 { 
+  margin: -99px;
+    text-align: center;
+    background-image: linear-gradient(to right, #cee5e2ff, #90ece2ff);
+    display: inline-block;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    font-size: 23px;
+}
+p {
+    background-image: linear-gradient(to right, #cad5efff, #a6cdf2ff);
+    display: inline-block;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin: 60px 0px;
+}
+        .card:active { border: 1.5px solid rgba(80,60,255, 0.6);
+        box-shadow: 1px 1px 35px rgba(70,55,255, 0.3);
+        }
+        .card2 {
+    padding: 5px;
+    width: 300px;
+    height: 30px;
+    background: rgba(170,55,255, 0.1);
+    border-radius: 23px;
+    border-bottom: none;
+    border: 1.5px solid rgba(70,50,255, 0.3);
+    box-shadow: 1px 1px 5px black;
+    transition: box-shadow 0.4s ease, border 0.4s ease;
+    text-align: center;
+}
+
+.card:active {
+    border: 1.5px solid rgba(80,60,255, 0.6);
+    box-shadow: 1px 1px 35px rgba(70,55,255, 0.3);
+}
+button { height: 50px;
+width: 340px;
+border: black;
+border-radius: 90px;  
+margin: 160px 0px;
+background-image: linear-gradient(to right, #87b2d0ff, #3e43f6ff, #5d9af9ff);
+font-size: 30px;
+font-weight: 400;
+letter-spacing: 2px;
+padding: 6px;
+text-align: center;
+color: linear-gradient(to right, #cdc7e4ff, #a57ce9ff);
+transition: height 0.3s ease, width 0.2s ease;
+box-shadow: 1px 1px 36px rgba(70,50,255, 0.4);
+}
+button:active { height: 45px;
+width: 290px}
+h3 {
+  background-image: linear-gradient(to right, #dacf9eff, #dfc62cff, #f8b72aff);
+  display: inline-block;
+  background-clip: text;
+-webkit-background-clip: text;
+color: transparent;
+-webkit-text-fill-color: transparent;
+background-size: 300% 100%;
+animation: gradientMove 7s ease-in-out infinite;
+font-size: 35px;
+text-shadow: 1px 1px 30px rgba(120,45,2, 0.9);
+font-family: 'Playfair Display', serif;
+}
+h4 {
+  font-size: 70px;
+    background-image: linear-gradient(to right, #cad5efff, #d5dff6ff);
+    display: inline-block;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin: 10px 0px;
+    font-family: 'Great Vibes', cursive;
+}
+@keyframes gradientMove {
+    0% { 
+        background-position: 0% 50%;
+        text-shadow: 1px 1px 30px rgba(120,45,2, 0.3);
+    }
+    50% { 
+        background-position: 100% 50%;
+        text-shadow: 1px 1px 40px rgba(120,23,2, 0.5);
+    }
+    100% { 
+        background-position: 0% 50%;
+        text-shadow: 1px 1px 80px rgba(120,55,4, 1);
+    }
+}
+::selection {
+    background: #4b5adbff; /* Цвет фона выделения */
+    color: #ffffff;        /* Цвет текста внутри выделения */
+}
+.card3 {
+  margin: -30px 15px;
+    padding: 23px;
+    width: 210px;
+    height: 170px;
+    background: rgba(170,55,255, 0.1);
+    border-radius: 23px;
+    border-bottom: none;
+    border: 1.5px solid rgba(70,50,255, 0.3);
+    box-shadow: 1px 1px 5px black;
+    transition: box-shadow 0.4s ease, border 0.4s ease;
+    text-align: center;
+}
+.card-image {
+  margin: 10px -300px;
+    width: 200px;     
+    height: 150px;    
+    border-radius: 15px;
+    object-fit: cover; 
+  transition: all 0.8s ease;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+    .card-image:active { box-shadow: 1px 1px 15px #cfd6dfff;
+    height: 300px;
+    width: 300px;
+    }
+    .no-vibrate {
+    text-decoration: none;
+    display: inline-block;
+    -webkit-tap-highlight-color: transparent;
+}
+    </style>
+</head>
+<body>
+  <div class="card">написать нам</div>
+  <div class="card2"> @ирина </div>
+<h1> уют и комфорт </h1> 
+<div class="h2">аренда домиков в стиле греций</div>
+
+<button> <h2> смотреть домик </h2> </button>
+<p> подзаголовок </p>
+</body> 
+<div class="body2">
+<h3> наш интерьер </h3> <br> <br>
+<h4> спальня </h4>
+    <img src="https://i.postimg.cc/SKT7qrT7/IMG-20260708-190527-990.jpg" class="card-image">
+    <img src="https://i.postimg.cc/s2jxKCcj/IMG-20260708-190533-899.jpg" class="card-image">
+    <img src="https://i.postimg.cc/05TG8Zxp/IMG-20260708-214021-040.jpg" class="card-image">
+</div>
+<div class="body3">
+  <h4> кухня </h4>
+  <img src="https://i.postimg.cc/zDM8Tv8s/IMG-20260709-102640-228.jpg" class="card-image">
+  <img src="https://i.postimg.cc/WpKT0zTQ/IMG-20260709-102204-063.jpg" class="card-image">
+  <img src="https://i.postimg.cc/c1j0fCdy/IMG-20260709-102203-958.jpg" class="card-image">
+</div>
+</html>
